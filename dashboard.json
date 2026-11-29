@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T14:22:20.637Z",
+  "generatedAt": "2026-11-29T15:22:19.299Z",
   "source": "live",
   "repos": [
     "niiashikwei/retrospect"
@@ -9,7 +9,7 @@
     "netHoursSavedPerWeek": 0,
     "netHoursSavedAllTime": 0,
     "grossHoursSavedPerWeek": 0,
-    "computeMinutesPerWeek": 73,
+    "computeMinutesPerWeek": 74,
     "criticalPathP50Sec": {
       "baseline": 22,
       "now": 22
@@ -22,12 +22,12 @@
       "baseline": null,
       "now": null
     },
-    "runsAnalysed": 72
+    "runsAnalysed": 73
   },
   "timeseries": [
     {
       "period": "2026-11-23",
-      "runs": 72,
+      "runs": 73,
       "p50Sec": 22,
       "p90Sec": 27
     }
@@ -50,10 +50,10 @@
     ],
     "minutes": [
       [
-        21.4
+        21.8
       ],
       [
-        5
+        5.1
       ],
       [
         0.2
