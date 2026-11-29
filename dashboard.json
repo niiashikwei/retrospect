@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T12:26:45.414Z",
+  "generatedAt": "2026-11-29T13:22:19.843Z",
   "source": "live",
   "repos": [
     "niiashikwei/retrospect"
@@ -9,7 +9,7 @@
     "netHoursSavedPerWeek": 0,
     "netHoursSavedAllTime": 0,
     "grossHoursSavedPerWeek": 0,
-    "computeMinutesPerWeek": 71,
+    "computeMinutesPerWeek": 72,
     "criticalPathP50Sec": {
       "baseline": 22,
       "now": 22
@@ -22,12 +22,12 @@
       "baseline": null,
       "now": null
     },
-    "runsAnalysed": 70
+    "runsAnalysed": 71
   },
   "timeseries": [
     {
       "period": "2026-11-23",
-      "runs": 70,
+      "runs": 71,
       "p50Sec": 22,
       "p90Sec": 27
     }
@@ -50,10 +50,10 @@
     ],
     "minutes": [
       [
-        20.7
+        21.1
       ],
       [
-        4.8
+        4.9
       ],
       [
         0.2
@@ -63,7 +63,7 @@
   "bottlenecks": [
     {
       "stage": "other",
-      "minutesPerWeek": 5.2,
+      "minutesPerWeek": 5.3,
       "shareOfCriticalPath": 0.806,
       "trend": "rising"
     },
@@ -87,7 +87,7 @@
     },
     {
       "stage": "queue",
-      "sec": 4.1
+      "sec": 4.2
     },
     {
       "stage": "typecheck",
