@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T15:23:08.188Z",
+  "generatedAt": "2026-12-04T16:24:25.556Z",
   "source": "live",
   "repos": [
     "niiashikwei/retrospect"
@@ -9,7 +9,7 @@
     "netHoursSavedPerWeek": 0,
     "netHoursSavedAllTime": 0,
     "grossHoursSavedPerWeek": 0,
-    "computeMinutesPerWeek": 169,
+    "computeMinutesPerWeek": 168,
     "criticalPathP50Sec": {
       "baseline": 22,
       "now": 26
